@@ -1,0 +1,36 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "Build Tetris SDL2",
+            "command": "C:/Strawberry/c/bin/g++.exe",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",
+                "${workspaceFolder}/*.cpp", 
+                "-o",
+                "${fileDirname}/${fileBasenameNoExtension}.exe",
+                "-I", "${workspaceFolder}",
+                "-L", "C:/Users/Admin/Desktop/UET/Programming/Advanced Programming/SDL2-2.28.5/x86_64-w64-mingw32/lib",
+                "-L", "C:/Users/Admin/Desktop/UET/Programming/Advanced Programming/SDL2_ttf-2.22.0/x86_64-w64-mingw32/lib",
+                "-L", "C:/Users/Admin/Desktop/UET/Programming/Advanced Programming/SDL2_image-2.8.2/x86_64-w64-mingw32/lib",
+                "-L", "C:/Users/Admin/Desktop/UET/Programming/Advanced Programming/SDL2_mixer-2.8.0/x86_64-w64-mingw32/lib",
+                "-lmingw32",
+                "-lSDL2main",
+                "-lSDL2",
+                "-lSDL2_ttf",
+                "-lSDL2_image",
+                "-lSDL2_mixer"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "Build Tetris Game"
+        }
+    ]
+}
